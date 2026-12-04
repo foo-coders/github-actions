@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/foo-coders/github-actions/compare/conventional-pr-title/v1.0.2...conventional-pr-title/v1.0.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** bump amannn/action-semantic-pull-request from 6.1.2 to 6.1.4 in /actions/conventional-pr-title ([#85](https://github.com/foo-coders/github-actions/issues/85)) ([0cd18cc](https://github.com/foo-coders/github-actions/commit/0cd18cc615bb7a6df678f168029da35d2324a840))
+
 ## [1.0.2](https://github.com/foo-coders/github-actions/compare/conventional-pr-title/v1.0.1...conventional-pr-title/v1.0.2) (2026-11-16)
 
 
