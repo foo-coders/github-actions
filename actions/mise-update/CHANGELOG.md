@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.11](https://github.com/foo-coders/github-actions/compare/mise-update/v1.0.10...mise-update/v1.0.11) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** bump actions/create-github-app-token from 3.3.0 to 3.4.0 in /actions/mise-update ([#81](https://github.com/foo-coders/github-actions/issues/81)) ([a1930b5](https://github.com/foo-coders/github-actions/commit/a1930b5d9989565881f96c0ba30a316307055f21))
+* **deps:** bump jdx/mise-action from 5.2.8 to 5.3.0 in /actions/mise-update ([#86](https://github.com/foo-coders/github-actions/issues/86)) ([e4f9bdf](https://github.com/foo-coders/github-actions/commit/e4f9bdfc6fd69a570b900eb1c4aef90b38be0778))
+
 ## [1.0.10](https://github.com/foo-coders/github-actions/compare/mise-update/v1.0.9...mise-update/v1.0.10) (2026-11-20)
 
 
