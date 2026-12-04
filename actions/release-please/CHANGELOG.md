@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/foo-coders/github-actions/compare/release-please/v1.0.2...release-please/v1.0.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** bump actions/create-github-app-token from 3.3.0 to 3.4.0 in /actions/release-please ([#82](https://github.com/foo-coders/github-actions/issues/82)) ([1b9239f](https://github.com/foo-coders/github-actions/commit/1b9239fb9f62783bd21fcca63369862528868fe6))
+
 ## [1.0.2](https://github.com/foo-coders/github-actions/compare/release-please/v1.0.1...release-please/v1.0.2) (2026-10-23)
 
 
