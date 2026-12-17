@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.12](https://github.com/foo-coders/github-actions/compare/mise-update/v1.0.11...mise-update/v1.0.12) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump jdx/mise-action from 5.3.0 to 5.5.0 in /actions/mise-update ([#92](https://github.com/foo-coders/github-actions/issues/92)) ([30be4e7](https://github.com/foo-coders/github-actions/commit/30be4e7701d421d679b955291090c5e0ce364e8c))
+
 ## [1.0.11](https://github.com/foo-coders/github-actions/compare/mise-update/v1.0.10...mise-update/v1.0.11) (2026-12-04)
 
 
